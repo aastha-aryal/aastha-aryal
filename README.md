@@ -8,17 +8,27 @@
   <img src="https://komarev.com/ghpvc/?username=aastha-aryal&label=Profile%20views&color=a18cd1&style=flat" alt="Profile views" />
 </p>
  
+<p align="center">
+  <img src="pp.jpeg" width="180" alt="Aastha Aryal" />
+</p>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/aastha-aryal-256664185/">
+    <img src="https://img.shields.io/badge/LinkedIn-Aastha_Aryal-0A66C2?style=for-the-badge" alt="LinkedIn" />
+  </a>
+</p>
+ 
+<p align="center">
+  <img src="tired-coder.svg" width="400" alt="A tired girl dozing at her computer" />
+</p>
+ 
 ---
  
 ## 🌸 About me
  
-```python
-class Aastha:
-    building = "College routine scheduling app"
-    learning = ["RAG", "AI agents", "LangChain"]
-    web      = ["Next.js", "React", "TypeScript"]
-    motto    = "Learn it, build it, improve it"
-```
+<p align="center">
+  <img src="about-me.svg" width="640" alt="Building a college routine scheduling app. Learning RAG, AI agents and LangChain. Web: Next.js, React, TypeScript. Motto: learn it, build it, improve it." />
+</p>
  
 ## 🛠️ My toolbox
  
@@ -42,6 +52,20 @@ class Aastha:
 </td>
 </tr>
 </table>
+ 
+## 📚 ProConnect Study Helper
+ 
+> My study buddy, built with Python and Streamlit.
+ 
+```mermaid
+flowchart LR
+    A[👩‍🎓 Student] --> B[🎈 Streamlit screen] --> C[🐍 Python logic] --> D[📚 Study help]
+```
+ 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
  
 ## 🗺️ My learning path
  
