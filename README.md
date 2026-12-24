@@ -1,22 +1,26 @@
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
-
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=aastha-aryal&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-about?username=aastha-aryal&mode=dark&v=2026-11-11" width="100%" alt="About Aastha Aryal: Computer Engineer" /></picture>
 
 <p><a href="https://github.com/aastha-aryal/aastha-aryal"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=0&r=aastha-aryal&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=0&r=aastha-aryal&mode=dark&v=2026-11-11" width="49%" alt="aastha-aryal: My profile" /></picture></a> <a href="https://github.com/aastha-aryal/Scheduler"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=1&r=Scheduler&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=1&r=Scheduler&mode=dark&v=2026-11-11" width="49%" alt="Scheduler: College routine scheduling AI assistant" /></picture></a> <a href="https://github.com/aastha-aryal/Gen-AI--Study-Helper"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=2&r=Gen-AI--Study-Helper&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=2&r=Gen-AI--Study-Helper&mode=dark&v=2026-11-11" width="49%" alt="Gen-AI--Study-Helper: Text summarizer for study with quizzes and questions" /></picture></a> <a href="https://github.com/aastha-aryal/Gen-AI-Internship"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=3&r=Gen-AI-Internship&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=3&r=Gen-AI-Internship&mode=dark&v=2026-11-11" width="49%" alt="Gen-AI-Internship: Internship" /></picture></a></p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=aastha-aryal&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-stack?username=aastha-aryal&mode=dark&v=2026-11-11" width="100%" alt="Languages I use" /></picture>
+<div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=aastha-aryal&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-log?username=aastha-aryal&mode=dark&v=2026-11-11" width="100%" alt="Last 26 weeks of contributions" /></picture>
+<a href="https://www.linkedin.com/in/aastha-aryal-256664185/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-4fd1c5?style=for-the-badge&logo=linkedin&logoColor=0c0a1d&labelColor=0c0a1d" alt="LinkedIn" /></a>
+<a href="https://github.com/aastha-aryal"><img src="https://img.shields.io/badge/GitHub-Follow_me-ff6b9a?style=for-the-badge&logo=github&logoColor=white&labelColor=0c0a1d" alt="GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=aastha-aryal&label=Profile+views&color=ffd166&style=for-the-badge" alt="Profile views" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aastha-aryal-256664185/"><img src="https://img.shields.io/badge/LinkedIn-Aastha_Aryal-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=aastha-aryal&label=Visitors&color=a18cd1&style=for-the-badge" alt="Visitors" />
-</p>
+</div>
+
+<br/>
 
 <table>
 <tr>
-<td width="35%" align="center"><img src="pp.jpeg" width="220" alt="Aastha Aryal" /><br><b>Hi, I’m Aastha 👋</b></td>
-<td width="65%" align="center"><img src="about-me.svg" width="100%" alt="Building a college scheduler; learning RAG, AI agents and LangChain" /></td>
+<td width="35%" align="center" valign="middle">
+  <img src="pp.jpeg" width="220" alt="Aastha Aryal" /><br/><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=FF6B9A&center=true&vCenter=true&width=420&height=60&lines=Hi%2C+I%27m+Aastha+%F0%9F%91%8B;Building+a+college+scheduler;Learning+RAG%2C+AI+agents+%26+LangChain" alt="Typing intro" />
+</td>
+<td width="65%" align="center" valign="middle">
+  <img src="about-me.svg" width="100%" alt="Building a college scheduler; learning RAG, AI agents and LangChain" />
+</td>
 </tr>
 </table>
 
@@ -46,6 +50,14 @@
 
 <p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/git/git-original.svg" width="44" height="44" alt="git" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/vscode/vscode-original.svg" width="44" height="44" alt="vscode" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/figma/figma-original.svg" width="44" height="44" alt="figma" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/postman/postman-original.svg" width="44" height="44" alt="postman" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/webpack/webpack-original.svg" width="44" height="44" alt="webpack" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/vitejs/vitejs-original.svg" width="44" height="44" alt="vitejs" /></p>
 
+## 🗺️ Project Map
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=aastha-aryal&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189431275%3Fv%3D4&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-graph?username=aastha-aryal&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189431275%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of my projects" /></picture>
+
+## 🚇 Commit Metro
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=dark&v=2026-11-11" width="100%" alt="My repositories as a metro map" /></picture>
+
 ## 🚀 My journey
 
 <img src="journey.svg" width="100%" alt="Web, Next.js, PostgreSQL, RAG, AI agents, Capstone" />
@@ -58,14 +70,6 @@
 </p>
 <p align="center"><img src="https://www.gitskins.com/api/section/stack?username=aastha-aryal&theme=github-dark&mode=dark" alt="Top languages" /></p>
 <p align="center"><img src="https://www.gitskins.com/api/section/heatmap?username=aastha-aryal&theme=github-dark&mode=dark" width="100%" alt="Contribution heatmap" /></p>
-
-## 🗺️ Project Map
-
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=aastha-aryal&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189431275%3Fv%3D4&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-graph?username=aastha-aryal&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189431275%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of my projects" /></picture>
-## 🚇 Commit Metro
-
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=dark&v=2026-11-11" width="100%" alt="My repositories as a metro map" /></picture>
-
 
 
 
