@@ -1,9 +1,10 @@
 ## Hi there 👋
 
-<!--
-**aastha-aryal/aastha-aryal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://githubcard.com/aastha-aryal/card?utm_source=github&utm_medium=readme">
+    <img src="https://githubcard.com/g/IpDwJYa8a9xJkp3j.svg" alt="GitHubCard profile card for aastha-aryal" />
+  </a>
+</p>
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
@@ -13,4 +14,3 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
