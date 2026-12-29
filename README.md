@@ -25,7 +25,16 @@
 ## 🚀 Latest Repositories
 
 <!-- LATEST_REPOS_START -->
-_Your latest public repositories will appear here automatically after the GitHub Action runs._
+| Repository | Description | Main language | Last updated |
+|---|---|---|---|
+| [Face-Recognition-App](https://github.com/aastha-aryal/Face-Recognition-App) | Face Recognition Attendance System using Python | Python | Dec 2026 |
+| [Scheduler](https://github.com/aastha-aryal/Scheduler) | College routine scheduling ai assistant | TypeScript | Dec 2026 |
+| [Scheduler.ai](https://github.com/aastha-aryal/Scheduler.ai) | AI handling of the scheduler app for college | Python | Dec 2026 |
+| [Study-Helper](https://github.com/aastha-aryal/Study-Helper) | A text summarizer for study with quizzes & questions. | Python | Dec 2026 |
+| [Gen-AI-Internship](https://github.com/aastha-aryal/Gen-AI-Internship) | Internship | Jupyter Notebook | Nov 2026 |
+| [Pro-connect](https://github.com/aastha-aryal/Pro-connect) | No description added | JavaScript | Mar 2026 |
+
+[View all repositories](https://github.com/aastha-aryal?tab=repositories)
 <!-- LATEST_REPOS_END -->
 
 ## 🛠️ Languages & Tools
