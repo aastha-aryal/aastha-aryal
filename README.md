@@ -1,35 +1,21 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=aastha-aryal&mode=light" /><img src="https://www.gitskins.com/api/section/metro-about?username=aastha-aryal&mode=dark" width="100%" alt="About Aastha Aryal: Computer Engineering student" /></picture>
 
-<div align="center">
-## 🌐 Connect With Me
-
- <div align="center">
+ &#x20;\<div align="center">
 
 ## 🌐 Connect With Me
 
-<p>
-  <a href="https://www.linkedin.com/in/aastha-aryal-256664185/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/aastha-aryal">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="mailto:rucheeta288@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/aastha-aryal-256664185/](https://www.linkedin.com/in/aastha-aryal-256664185/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="45" alt="LinkedIn" />   \</a>   \&nbsp;\&nbsp;\&nbsp;\&nbsp;   \<a href="[https://github.com/aastha-aryal](https://github.com/aastha-aryal)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45" alt="GitHub" />   \</a>   \&nbsp;\&nbsp;\&nbsp;\&nbsp;   \<a href="mailto\:rucheeta288\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="45" alt="Gmail" />   \</a> \</p>
 
-<br/>
+\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=aastha-aryal&label=PROFILE+VIEWS&color=ff6b9a&style=flat-square" alt="Profile views" />
+\<img src="[https://komarev.com/ghpvc/?username=aastha-aryal&label=PROFILE+VIEWS&color=ff6b9a&style=for-the-badge](https://komarev.com/ghpvc/?username=aastha-aryal\&label=PROFILE+VIEWS\&color=ff6b9a\&style=for-the-badge)" alt="Profile views" />
 
-<br/><br/>
+\<br/>\<br/>
 
 **Let's connect, collaborate, and build something meaningful! 🚀**
 
-</div>
+\</div>
+
 
 <table>
 <tr>
