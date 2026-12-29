@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/aastha-aryal-256664185/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-4fd1c5?style=for-the-badge&logo=linkedin&logoColor=0c0a1d&labelColor=0c0a1d" alt="LinkedIn" /></a>
-<a href="https://github.com/aastha-aryal"><img src="https://img.shields.io/badge/GitHub-Follow_me-ff6b9a?style=for-the-badge&logo=github&logoColor=white&labelColor=0c0a1d" alt="GitHub" /></a>
 <img src="https://komarev.com/ghpvc/?username=aastha-aryal&label=Profile+views&color=ffd166&style=for-the-badge" alt="Profile views" />
 
 </div>
@@ -70,7 +68,7 @@
 
 ## 🚇 Commit Metro
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=light" /><img src="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=dark" width="100%" alt="My repositories as a metro map" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=light" /><img src="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=dark" width="110%" alt="My repositories as a metro map" /></picture>
 
 ## 🌱 My Developer Journey
 
@@ -94,10 +92,24 @@
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/aastha-aryal-256664185/](https://www.linkedin.com/in/aastha-aryal-256664185/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="45" alt="LinkedIn" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="[https://github.com/aastha-aryal](https://github.com/aastha-aryal)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45" alt="GitHub" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="mailto:">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="45" alt="Email" />   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aastha-aryal-256664185/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/aastha-aryal">
+    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:rucheeta288@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="45" alt="Email" />
+  </a>
+</p>
 
-\<p align="center">   \<em>Computer Engineering student passionate about software development and Generative AI, building practical projects with Python, JavaScript, and modern technologies.\</em> \</p>
+<p align="center">
+  <em>Computer Engineering student passionate about software development and Generative AI, building practical projects with Python, JavaScript, and modern technologies.</em>
+</p>
 
-\<p align="center">
-&#x20; \<sub>Aastha Aryal · Generated with \<a href="[https://www.gitskins.com/readme-generator](https://www.gitskins.com/readme-generator)">GitSkins\</a>\</sub>
-\</p>
+<p align="center">
+  <sub>Aastha Aryal · Generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+</p>
