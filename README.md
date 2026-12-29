@@ -22,21 +22,6 @@
 </tr>
 </table>
 
-## 🚀 Latest Repositories
-
-<!-- LATEST_REPOS_START -->
-| Repository | Description | Main language | Last updated |
-|---|---|---|---|
-| [Face-Recognition-App](https://github.com/aastha-aryal/Face-Recognition-App) | Face Recognition Attendance System using Python | Python | Dec 2026 |
-| [Scheduler](https://github.com/aastha-aryal/Scheduler) | College routine scheduling ai assistant | TypeScript | Dec 2026 |
-| [Scheduler.ai](https://github.com/aastha-aryal/Scheduler.ai) | AI handling of the scheduler app for college | Python | Dec 2026 |
-| [Study-Helper](https://github.com/aastha-aryal/Study-Helper) | A text summarizer for study with quizzes & questions. | Python | Dec 2026 |
-| [Gen-AI-Internship](https://github.com/aastha-aryal/Gen-AI-Internship) | Internship | Jupyter Notebook | Nov 2026 |
-| [Pro-connect](https://github.com/aastha-aryal/Pro-connect) | No description added | JavaScript | Mar 2026 |
-
-[View all repositories](https://github.com/aastha-aryal?tab=repositories)
-<!-- LATEST_REPOS_END -->
-
 ## 🛠️ Languages & Tools
 
 **Programming languages**
@@ -97,7 +82,6 @@
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=aastha-aryal&show_icons=true&theme=github_dark&hide_border=true" width="49%" alt="GitHub statistics" />
-<img src="https://streak-stats.demolab.com/?user=aastha-aryal&theme=nightowl&hide_border=true" width="49%" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
@@ -107,3 +91,13 @@
 <p align="center">
 <img src="https://www.gitskins.com/api/section/heatmap?username=aastha-aryal&theme=github-dark&mode=dark" width="100%" alt="GitHub contribution heatmap" />
 </p>
+
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/aastha-aryal-256664185/](https://www.linkedin.com/in/aastha-aryal-256664185/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="45" alt="LinkedIn" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="[https://github.com/aastha-aryal](https://github.com/aastha-aryal)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45" alt="GitHub" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="mailto:">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="45" alt="Email" />   \</a> \</p>
+
+\<p align="center">   \<em>Computer Engineering student passionate about software development and Generative AI, building practical projects with Python, JavaScript, and modern technologies.\</em> \</p>
+
+\<p align="center">
+&#x20; \<sub>Aastha Aryal · Generated with \<a href="[https://www.gitskins.com/readme-generator](https://www.gitskins.com/readme-generator)">GitSkins\</a>\</sub>
+\</p>
