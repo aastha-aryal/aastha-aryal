@@ -1,20 +1,5 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=aastha-aryal&mode=light" /><img src="https://www.gitskins.com/api/section/metro-about?username=aastha-aryal&mode=dark" width="100%" alt="About Aastha Aryal: Computer Engineering student" /></picture>
 
- &#x20;\<div align="center">
-
-## 🌐 Connect With Me
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/aastha-aryal-256664185/](https://www.linkedin.com/in/aastha-aryal-256664185/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="45" alt="LinkedIn" />   \</a>   \&nbsp;\&nbsp;\&nbsp;\&nbsp;   \<a href="[https://github.com/aastha-aryal](https://github.com/aastha-aryal)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45" alt="GitHub" />   \</a>   \&nbsp;\&nbsp;\&nbsp;\&nbsp;   \<a href="mailto\:rucheeta288\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="45" alt="Gmail" />   \</a> \</p>
-
-\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=aastha-aryal&label=PROFILE+VIEWS&color=ff6b9a&style=for-the-badge](https://komarev.com/ghpvc/?username=aastha-aryal\&label=PROFILE+VIEWS\&color=ff6b9a\&style=for-the-badge)" alt="Profile views" />
-
-\<br/>\<br/>
-
-**Let's connect, collaborate, and build something meaningful! 🚀**
-
-\</div>
 
 <table>
 <tr>
@@ -84,9 +69,20 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=aastha-aryal&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity over time" />
 </p>
 
-## About Me
-<p align="center">
-  <em>Computer Engineering student passionate about software development and Generative AI, building practical projects with Python, JavaScript, and modern technologies.</em>
-</p>
+## 🌐 Connect With Me
 
+<div align="center">
 
+<p>   <a href="https://www.linkedin.com/in/aastha-aryal-256664185/">     <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn" />   </a>   &nbsp;&nbsp;&nbsp;&nbsp;   <a href="https://github.com/aastha-aryal">     <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub" />   </a>   &nbsp;&nbsp;&nbsp;&nbsp;   <a href="mailto:rucheeta288@gmail.com">     <img src="https://skillicons.dev/icons?i=gmail" width="45" alt="Gmail" />   </a> </p>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=aastha-aryal&label=PROFILE+VIEWS&color=ff6b9a&style=for-the-badge" alt="Profile views" />
+
+<br/><br/>
+
+Let's connect, collaborate, and build something meaningful! 🚀
+
+</div>
+
+<br/>
