@@ -1,6 +1,4 @@
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=aastha-aryal&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-about?username=aastha-aryal&mode=dark&v=2026-11-11" width="100%" alt="About Aastha Aryal: Computer Engineer" /></picture>
-
-<p><a href="https://github.com/aastha-aryal/aastha-aryal"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=0&r=aastha-aryal&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=0&r=aastha-aryal&mode=dark&v=2026-11-11" width="49%" alt="aastha-aryal: My profile" /></picture></a> <a href="https://github.com/aastha-aryal/Scheduler"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=1&r=Scheduler&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=1&r=Scheduler&mode=dark&v=2026-11-11" width="49%" alt="Scheduler: College routine scheduling AI assistant" /></picture></a> <a href="https://github.com/aastha-aryal/Gen-AI--Study-Helper"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=2&r=Gen-AI--Study-Helper&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=2&r=Gen-AI--Study-Helper&mode=dark&v=2026-11-11" width="49%" alt="Gen-AI--Study-Helper: Text summarizer for study with quizzes and questions" /></picture></a> <a href="https://github.com/aastha-aryal/Gen-AI-Internship"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=3&r=Gen-AI-Internship&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aastha-aryal&i=3&r=Gen-AI-Internship&mode=dark&v=2026-11-11" width="49%" alt="Gen-AI-Internship: Internship" /></picture></a></p>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=aastha-aryal&mode=light" /><img src="https://www.gitskins.com/api/section/metro-about?username=aastha-aryal&mode=dark" width="100%" alt="About Aastha Aryal: Computer Engineering student" /></picture>
 
 <div align="center">
 
@@ -16,60 +14,87 @@
 <tr>
 <td width="35%" align="center" valign="middle">
   <img src="pp.jpeg" width="220" alt="Aastha Aryal" /><br/><br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=FF6B9A&center=true&vCenter=true&width=420&height=60&lines=Hi%2C+I%27m+Aastha+%F0%9F%91%8B;Building+a+college+scheduler;Learning+RAG%2C+AI+agents+%26+LangChain" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=FF6B9A&center=true&vCenter=true&width=420&height=60&lines=Hi%2C+I%27m+Aastha+%F0%9F%91%8B;Computer+Engineering+Student;Building+with+Python+%26+JavaScript;Exploring+Generative+AI+%26+RAG" alt="Typing intro" />
 </td>
 <td width="65%" align="center" valign="middle">
-  <img src="about-me.svg" width="100%" alt="Building a college scheduler; learning RAG, AI agents and LangChain" />
+  <img src="about-me.svg" width="100%" alt="Computer engineering, software development and generative AI" />
 </td>
 </tr>
 </table>
 
+## 🚀 Latest Repositories
+
+<!-- LATEST_REPOS_START -->
+_Your latest public repositories will appear here automatically after the GitHub Action runs._
+<!-- LATEST_REPOS_END -->
+
 ## 🛠️ Languages & Tools
 
-**Programming**
+**Programming languages**
 
-<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/javascript/javascript-original.svg" width="44" height="44" alt="javascript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/typescript/typescript-original.svg" width="44" height="44" alt="typescript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/python/python-original.svg" width="44" height="44" alt="python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/java/java-original.svg" width="44" height="44" alt="java" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/cplusplus/cplusplus-original.svg" width="44" height="44" alt="cplusplus" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/php/php-original.svg" width="44" height="44" alt="php" /></p>
+<p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/python/python-original.svg" width="44" height="44" alt="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/java/java-original.svg" width="44" height="44" alt="Java" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/cplusplus/cplusplus-original.svg" width="44" height="44" alt="C++" />
+</p>
 
 **Frontend**
 
-<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/react/react-original.svg" width="44" height="44" alt="react" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/nextjs/nextjs-original.svg" width="44" height="44" alt="nextjs" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" width="44" height="44" alt="html5" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" width="44" height="44" alt="css3" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/tailwindcss/tailwindcss-original.svg" width="44" height="44" alt="tailwindcss" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/bootstrap/bootstrap-plain.svg" width="44" height="44" alt="bootstrap" /></p>
+<p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/react/react-original.svg" width="44" height="44" alt="React" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" width="44" height="44" alt="HTML5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" width="44" height="44" alt="CSS3" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/tailwindcss/tailwindcss-original.svg" width="44" height="44" alt="Tailwind CSS" />
+</p>
 
-**Backend**
+**Backend & AI**
 
-<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/nodejs/nodejs-original.svg" width="44" height="44" alt="nodejs" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/express/express-original.svg" width="44" height="44" alt="express" /></p>
+<p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/nodejs/nodejs-original.svg" width="44" height="44" alt="Node.js" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/express/express-original.svg" width="44" height="44" alt="Express" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/django/django-plain.svg" width="44" height="44" alt="Django" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" height="36" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white" height="36" alt="Gemini API" />
+</p>
 
-**Database**
+**Databases & developer tools**
 
-<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/mysql/mysql-original.svg" width="44" height="44" alt="mysql" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="postgresql" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/mongodb/mongodb-original.svg" width="44" height="44" alt="mongodb" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/redis/redis-original.svg" width="44" height="44" alt="redis" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/sqlite/sqlite-original.svg" width="44" height="44" alt="sqlite" /></p>
-
-**DevOps & Cloud**
-
-<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/docker/docker-original.svg" width="44" height="44" alt="docker" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/kubernetes/kubernetes-original.svg" width="44" height="44" alt="kubernetes" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="44" height="44" alt="amazonwebservices" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/googlecloud/googlecloud-original.svg" width="44" height="44" alt="googlecloud" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/azure/azure-original.svg" width="44" height="44" alt="azure" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/jenkins/jenkins-original.svg" width="44" height="44" alt="jenkins" /></p>
-
-**Tools**
-
-<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/git/git-original.svg" width="44" height="44" alt="git" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/vscode/vscode-original.svg" width="44" height="44" alt="vscode" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/figma/figma-original.svg" width="44" height="44" alt="figma" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/postman/postman-original.svg" width="44" height="44" alt="postman" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/webpack/webpack-original.svg" width="44" height="44" alt="webpack" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/vitejs/vitejs-original.svg" width="44" height="44" alt="vitejs" /></p>
+<p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="PostgreSQL" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/mongodb/mongodb-original.svg" width="44" height="44" alt="MongoDB" />
+<img src="https://img.shields.io/badge/ChromaDB-Vector_DB-5B4BDB?style=flat" height="36" alt="ChromaDB" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/git/git-original.svg" width="44" height="44" alt="Git" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/docker/docker-original.svg" width="44" height="44" alt="Docker" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/vscode/vscode-original.svg" width="44" height="44" alt="VS Code" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/postman/postman-original.svg" width="44" height="44" alt="Postman" />
+</p>
 
 ## 🗺️ Project Map
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=aastha-aryal&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189431275%3Fv%3D4&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-graph?username=aastha-aryal&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189431275%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of my projects" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=aastha-aryal&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189431275%3Fv%3D4&mode=light" /><img src="https://www.gitskins.com/api/section/map-graph?username=aastha-aryal&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189431275%3Fv%3D4&mode=dark" width="100%" alt="A map of my GitHub projects" /></picture>
 
 ## 🚇 Commit Metro
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=dark&v=2026-11-11" width="100%" alt="My repositories as a metro map" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=light" /><img src="https://www.gitskins.com/api/section/metro-map?username=aastha-aryal&mode=dark" width="100%" alt="My repositories as a metro map" /></picture>
 
-## 🚀 My journey
-
-<img src="journey.svg" width="100%" alt="Web, Next.js, PostgreSQL, RAG, AI agents, Capstone" />
-
-## 📊 GitHub stats
+## 🌱 My Developer Journey
 
 <p align="center">
-<img src="https://www.gitskins.com/api/section/stats?username=aastha-aryal&theme=github-dark&mode=dark" width="49%" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com/?user=aastha-aryal&theme=nightowl&hide_border=true" width="49%" alt="GitHub streak" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aastha-aryal&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity over time" />
 </p>
-<p align="center"><img src="https://www.gitskins.com/api/section/stack?username=aastha-aryal&theme=github-dark&mode=dark" alt="Top languages" /></p>
-<p align="center"><img src="https://www.gitskins.com/api/section/heatmap?username=aastha-aryal&theme=github-dark&mode=dark" width="100%" alt="Contribution heatmap" /></p>
 
+## 📊 GitHub Stats
 
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=aastha-aryal&show_icons=true&theme=github_dark&hide_border=true" width="49%" alt="GitHub statistics" />
+<img src="https://streak-stats.demolab.com/?user=aastha-aryal&theme=nightowl&hide_border=true" width="49%" alt="GitHub contribution streak" />
+</p>
 
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aastha-aryal&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages in public repositories" />
+</p>
+
+<p align="center">
+<img src="https://www.gitskins.com/api/section/heatmap?username=aastha-aryal&theme=github-dark&mode=dark" width="100%" alt="GitHub contribution heatmap" />
+</p>
